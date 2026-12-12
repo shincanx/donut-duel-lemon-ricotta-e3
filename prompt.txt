@@ -1,0 +1,1 @@
+ENTRY: e3 slug u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7 "Donut Duel: Recipes Go Head to Head", deadline 2026-12-13T01:00Z. GitHub-backed (repo_url+commit_sha required). Gate: entry.txt 1-1000 karakter. Judge: resep bahan exact + metode times/temperatures + glaze/topping, beginner bisa masak malam ini, method benar-benar works.
